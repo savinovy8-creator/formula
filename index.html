@@ -387,15 +387,14 @@ html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#15
 #shakti-love .sl-order-card-line{font-size:18px;margin:0 0 8px;color:var(--ink)}
 #shakti-love .sl-order-main{width:100%;margin:22px 0 0;min-height:60px;font-size:18px}
 #shakti-love .sl-order-card-note{font-size:15.5px;color:var(--muted);margin:16px 0 0}
-#shakti-love .sl-modal{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(21,10,28,.84)}
-#shakti-love .sl-modal.sl-open{display:flex}
+#shakti-love .sl-modal{position:fixed;inset:0;z-index:200;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(21,10,28,.84);visibility:hidden;opacity:0;pointer-events:none;transition:opacity .2s}
+#shakti-love .sl-modal.sl-open{visibility:visible;opacity:1;pointer-events:auto}
 #shakti-love .sl-modal-box{position:relative;width:min(580px,100%);max-height:92vh;overflow:auto;background:var(--cream);color:var(--ink);border-radius:14px;padding:38px 28px 28px;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 60px rgba(217,185,139,.18)}
 #shakti-love .sl-modal-box h3{font-family:var(--serif);font-size:34px;line-height:1.1;color:var(--wine);margin:0 0 8px}
 #shakti-love .sl-modal-sub{margin:0 0 20px;color:var(--muted);font-size:17px}
 #shakti-love .sl-modal-close{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--wine);font-size:32px;line-height:1;cursor:pointer}
 #shakti-love .sl-modal-close:hover{background:rgba(78,41,55,.08)}
 #shakti-love #sl-widget-mount{min-height:120px}
-#shakti-love .sl-modal-load,#shakti-love .sl-modal-fallback{color:var(--muted);font-size:17px}
 </style>
 <!-- Версия 5 · доработка. CONFIG, FESTIVE, PHOTOS и TESTIMONIALS внизу. Для внутреннего просмотра установите CONFIG.preview: true. Клиентские данные открываются отдельными флагами. --></head>
 <body class="sl-page">
@@ -672,7 +671,7 @@ html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#15
     </section>
   </main>
   <footer class="sl-footer"><div class="sl-wrap sl-footer-in"><span>Школа Шакти</span><span id="sl-footer-links"></span><span class="sl-art-credit">Предметные сцены созданы для Школы Шакти с помощью OpenAI ImageGen.</span></div></footer>
-  <div class="sl-modal" id="sl-order-modal" role="dialog" aria-modal="true" aria-labelledby="sl-modal-title" aria-hidden="true"><div class="sl-modal-box"><button type="button" class="sl-modal-close" id="sl-modal-close" aria-label="Закрыть">×</button><h3 id="sl-modal-title">Принять участие</h3><p class="sl-modal-sub">«Формула любви от А до Я» · старт <span data-sl="startDate">30 января 2027</span></p><div id="sl-widget-mount"><p class="sl-modal-load" id="sl-modal-load">Загружаем форму…</p></div><p class="sl-modal-fallback" id="sl-modal-fallback" hidden>Форма не загрузилась. Напишите Шакти в том же чате — она поможет оформить участие.</p></div></div>
+  <div class="sl-modal" id="sl-order-modal" role="dialog" aria-modal="true" aria-labelledby="sl-modal-title" aria-hidden="true"><div class="sl-modal-box"><button type="button" class="sl-modal-close" id="sl-modal-close" aria-label="Закрыть">×</button><h3 id="sl-modal-title">Принять участие</h3><p class="sl-modal-sub">«Формула любви от А до Я» · старт <span data-sl="startDate">30 января 2027</span></p><div id="sl-widget-mount"><script id="2726c1d46691bf565963d1a01da88b4f080b4897" src="https://shaktischool.getcourse.ru/pl/lite/widget/script?id=1698424"></script></div></div></div>
   <div class="sl-sticky-mob" id="sl-sticky-mob" hidden><a class="sl-btn sl-btn-gold" href="#participation">Выбрать участие</a></div>
 </div>
 
@@ -1035,24 +1034,13 @@ const TESTIMONIALS = [ /* { approved:true, text:"", author:"", program:"Форм
 </script>
 <script>
 (function(){
-  var W={id:"2726c1d46691bf565963d1a01da88b4f080b4897",src:"https://shaktischool.getcourse.ru/pl/lite/widget/script?id=1698424"};
-  var modal=document.getElementById("sl-order-modal"),mount=document.getElementById("sl-widget-mount"),load=document.getElementById("sl-modal-load"),fb=document.getElementById("sl-modal-fallback"),closeBtn=document.getElementById("sl-modal-close");
-  if(!modal||!mount)return;
-  var loaded=false,last=null;
-  function loadWidget(){
-    if(loaded)return; loaded=true;
-    var s=document.createElement("script");
-    s.id=W.id; s.src=W.src; s.async=true;
-    s.addEventListener("load",function(){ if(load)load.hidden=true; });
-    s.addEventListener("error",function(){ loaded=false; if(load)load.hidden=true; fb.hidden=false; });
-    mount.appendChild(s);
-  }
+  var modal=document.getElementById("sl-order-modal"),closeBtn=document.getElementById("sl-modal-close"),last=null;
+  if(!modal)return;
   function open(e){
     if(e)e.preventDefault();
     last=document.activeElement;
     modal.classList.add("sl-open"); modal.setAttribute("aria-hidden","false");
-    document.documentElement.style.overflow="hidden";
-    loadWidget(); closeBtn.focus();
+    document.documentElement.style.overflow="hidden"; closeBtn.focus();
   }
   function close(){
     modal.classList.remove("sl-open"); modal.setAttribute("aria-hidden","true");
