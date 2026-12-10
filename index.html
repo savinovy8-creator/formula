@@ -1,16 +1,3 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Формула любви от А до Я — Школа Шакти</title>
-<meta name="description" content="Групповая программа со Шакти «Формула любви от А до Я». Старт 30 января 2027, 8 встреч в выходные, около двух месяцев.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Формула любви от А до Я — Школа Шакти">
-<meta property="og:description" content="Групповая программа со Шакти. 30 января 2027 · 8 встреч в выходные · около двух месяцев.">
-
-
-
 <style>@font-face {
   font-family: 'Cormorant Garamond';
   font-style: italic;
@@ -70,7 +57,7 @@
 --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;--sans:"Golos Text",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
 color:var(--ink);background:var(--ivory);font-family:var(--sans);font-size:18px;line-height:1.62;-webkit-font-smoothing:antialiased;position:relative}
 #shakti-love *,#shakti-love *::before,#shakti-love *::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#150A1C}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#shakti-love *{transition:none!important;animation:none!important}}
 #shakti-love a{color:inherit}#shakti-love :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:3px}
 #shakti-love [hidden]{display:none!important}
@@ -394,10 +381,27 @@ html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#15
 #shakti-love .sl-modal-sub{margin:0 0 20px;color:var(--muted);font-size:17px}
 #shakti-love .sl-modal-close{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;border-radius:50%;background:transparent;color:var(--wine);font-size:32px;line-height:1;cursor:pointer}
 #shakti-love .sl-modal-close:hover{background:rgba(78,41,55,.08)}
-#shakti-love #sl-widget-mount{min-height:120px}
+
+#shakti-love .sl-part-r{gap:0}
+#shakti-love .sl-tar-start{font-weight:600;margin:0 0 18px;font-size:18px}
+#shakti-love .sl-tar{border:1px solid rgba(155,123,85,.55);border-radius:10px;padding:24px 22px;margin:0 0 18px;background:#fff;text-align:left}
+#shakti-love .sl-tar-plus{background:linear-gradient(180deg,#fffaf0,#f6ead6);border-color:var(--bronze)}
+#shakti-love .sl-tar-tag{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--bronze);font-weight:600;margin:0 0 6px}
+#shakti-love .sl-tar-name{font-family:var(--serif);font-size:28px;line-height:1.1;color:var(--wine);margin:0 0 10px}
+#shakti-love .sl-tar-old{margin:0;font-size:20px;color:var(--muted)}
+#shakti-love .sl-tar-price{font-family:var(--serif);font-size:clamp(46px,5.4vw,60px);line-height:1;font-weight:600;color:var(--wine);margin:2px 0 6px}
+#shakti-love .sl-tar-save{display:inline-block;margin:0 0 12px;padding:3px 12px;border-radius:999px;background:var(--wine);color:var(--gold);font-size:14.5px;font-weight:600}
+#shakti-love .sl-tar-calc{margin:0 0 4px;font-size:16px;color:var(--muted);line-height:1.5}
+#shakti-love .sl-tar-desc{font-size:16px;line-height:1.5;margin:0 0 18px;color:var(--ink)}
+#shakti-love .sl-order-alt{background:transparent;color:var(--wine);border-color:var(--wine);margin-top:12px}
+#shakti-love .sl-order-alt:hover{background:var(--wine);color:var(--cream)}
+#shakti-love .sl-s{opacity:.7}
+#shakti-love .sl-wmount{min-height:120px}
+#shakti-love .sl-wmount.sl-off{position:absolute;left:0;right:0;height:0;min-height:0;overflow:hidden;visibility:hidden;pointer-events:none}
+
+#shakti-love{max-width:none;overflow-x:clip;box-sizing:border-box}
+#shakti-love img{max-width:100%}
 </style>
-<!-- Версия 5 · доработка. CONFIG, FESTIVE, PHOTOS и TESTIMONIALS внизу. Для внутреннего просмотра установите CONFIG.preview: true. Клиентские данные открываются отдельными флагами. --></head>
-<body class="sl-page">
 <div id="shakti-love">
   <canvas id="sl-snow" aria-hidden="true" hidden=""></canvas>
   <div class="sl-preview-bar" id="sl-preview-bar" hidden="">Предпросмотр программы</div>
@@ -618,10 +622,24 @@ html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#15
             <div id="sl-part-bonuses" style="margin-top:34px;padding-top:26px;border-top:1px solid var(--line-w)" hidden=""><h3 style="font-size:26px">+ 3 бонуса входят в участие</h3><ul class="sl-check"><li>Личная консультация 1:1 с Шакти.</li><li>Отдельная групповая встреча «Путешествие в аркан „Мир“».</li><li>Запись мастер-класса «Расставание с прошлым».</li></ul><a href="#bonuses">Подробнее о бонусах</a></div>
           </div>
           <div class="sl-part-r">
-            <div id="sl-part-price-wrap" hidden=""><p class="sl-price-num" data-sl="price">60 000 ₽</p><p class="sl-muted" style="margin:8px 0 20px">Стоимость участия за всю программу</p></div>
-            <p style="font-weight:600;margin:0 0 16px">Начало <span data-sl="startDate">30 января 2027</span></p>
-            <p class="sl-muted" style="font-size:16px;margin:0 0 28px">Условия участия можно уточнить у Шакти.</p>
-            <a class="sl-btn" href="#order" data-sl-open-order>Принять участие</a>
+            <p class="sl-tar-start">Начало <span data-sl="startDate">30 января 2027</span></p>
+            <div class="sl-tar">
+              <p class="sl-tar-tag">Основной тариф</p>
+              <h3 class="sl-tar-name">Участие в программе</h3>
+              <p class="sl-tar-old"><s>102 000 ₽</s></p>
+              <p class="sl-tar-price">59 000 ₽</p>
+              <p class="sl-tar-save">Выгода 43 000 ₽</p>
+              <p class="sl-tar-desc">Восемь встреч и три бонуса: консультация 1:1, групповая встреча «Путешествие в аркан „Мир“» и запись мастер-класса.</p>
+              <a class="sl-btn sl-btn-gold" href="#order" data-sl-open-order="1">Принять участие</a>
+            </div>
+            <div class="sl-tar sl-tar-plus">
+              <p class="sl-tar-tag">С индивидуальной работой</p>
+              <h3 class="sl-tar-name">Участие + 4 консультации</h3>
+              <p class="sl-tar-calc">59 000 ₽ программа<br>+ 32 000 ₽ четыре консультации с Шакти (4 × 8 000 ₽)</p>
+              <p class="sl-tar-price">91 000 ₽</p>
+              <p class="sl-tar-desc">Всё из основного тарифа и четыре индивидуальные консультации с Шакти. Для участниц программы консультации идут по специальной цене.</p>
+              <a class="sl-btn" href="#order" data-sl-open-order="2">Принять участие с консультациями</a>
+            </div>
             <p class="sl-muted" style="font-size:15px;margin:18px 0 0">Есть вопрос об участии? Напишите Шакти в том же чате, где вы общались.<span id="sl-part-help" hidden> <a id="sl-part-help-a">Написать</a></span></p>
           </div>
         </div>
@@ -657,7 +675,7 @@ html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#15
             <p class="sl-legal" id="sl-order-legal" hidden></p>
           </div>
           <div id="checkout-widget" class="sl-checkout">
-            <div id="sl-contact-checkout"><p class="sl-contact-title">Оформление участия</p><p class="sl-order-card-line">«Формула любви от А до Я» · старт <span data-sl="startDate">30 января 2027</span></p><p class="sl-order-card-line">Нажмите «Принять участие» — откроется форма GetCourse для оформления участия.</p><button type="button" class="sl-btn sl-btn-gold sl-order-main" data-sl-open-order>Принять участие</button><p class="sl-order-card-note">В участие входят основная программа и <a href="#bonuses">все три бонуса</a>.</p><p class="sl-order-card-note">Остались вопросы? Напишите Шакти в том же чате, где вы общались.</p><a id="sl-checkout-contact" class="sl-btn" hidden>Написать Шакти</a></div><!-- Вставить будущий виджет заказа здесь -->
+            <div id="sl-contact-checkout"><p class="sl-contact-title">Оформление участия</p><p class="sl-order-card-line">«Формула любви от А до Я» · старт <span data-sl="startDate">30 января 2027</span></p><p class="sl-order-card-line">Выберите вариант участия — откроется форма оформления.</p><button type="button" class="sl-btn sl-btn-gold sl-order-main" data-sl-open-order="1"><span>Принять участие · <s class="sl-s">102 000</s> 59 000 ₽</span></button><button type="button" class="sl-btn sl-order-main sl-order-alt" data-sl-open-order="2">Участие + 4 консультации · 91 000 ₽</button><p class="sl-order-card-note">В оба варианта входят основная программа и <a href="#bonuses">все три бонуса</a>. Четыре консультации с Шакти — по 8 000 ₽ при участии в программе.</p><p class="sl-order-card-note">Остались вопросы? Напишите Шакти в том же чате, где вы общались.</p><a id="sl-checkout-contact" class="sl-btn" hidden>Написать Шакти</a></div><!-- Вставить будущий виджет заказа здесь -->
             <div id="sl-demo-checkout" hidden="">
               <p class="sl-demo-note">Демонстрационный блок. Оплата недоступна</p>
               <div class="sl-demo-row"><span>Формула любви от А до Я</span><b data-sl="price">60 000 ₽</b></div>
@@ -672,11 +690,12 @@ html{scroll-behavior:smooth;scroll-padding-top:78px}body{margin:0;background:#15
     </section>
   </main>
   <footer class="sl-footer"><div class="sl-wrap sl-footer-in"><span>ИП Савинова Екатерина Юрьевна<br>ИНН 381100625712<br>ОГРНИП 321385000101437</span><span><a href="https://shaktischool.getcourse.ru/oferta_shkti_school">Договор оферты</a><br><a href="http://surl.li/skggdt">Образовательная лицензия</a><br><a href="https://shaktischool.getcourse.ru/privacy_policy">Политика конфиденциальности</a></span><span id="sl-footer-links" hidden></span></div></footer>
-  <div class="sl-modal" id="sl-order-modal" role="dialog" aria-modal="true" aria-labelledby="sl-modal-title" aria-hidden="true"><div class="sl-modal-box"><button type="button" class="sl-modal-close" id="sl-modal-close" aria-label="Закрыть">×</button><h3 id="sl-modal-title">Принять участие</h3><p class="sl-modal-sub">«Формула любви от А до Я» · старт <span data-sl="startDate">30 января 2027</span></p><div id="sl-widget-mount"><script id="2726c1d46691bf565963d1a01da88b4f080b4897" src="https://shaktischool.getcourse.ru/pl/lite/widget/script?id=1698424"></script></div></div></div>
+  <div class="sl-modal" id="sl-order-modal" role="dialog" aria-modal="true" aria-labelledby="sl-modal-title" aria-hidden="true"><div class="sl-modal-box"><button type="button" class="sl-modal-close" id="sl-modal-close" aria-label="Закрыть">×</button><h3 id="sl-modal-title">Принять участие</h3><p class="sl-modal-sub">«Формула любви от А до Я» · старт <span data-sl="startDate">30 января 2027</span><br><b id="sl-modal-tariff">Участие в программе · 59 000 ₽</b></p><div class="sl-wmount" id="sl-widget-mount-1"><script id="2726c1d46691bf565963d1a01da88b4f080b4897" src="https://shaktischool.getcourse.ru/pl/lite/widget/script?id=1698424"></script></div><div class="sl-wmount sl-off" id="sl-widget-mount-2"><script id="3164639c3cf7c22c7f2d67da5a73182265a913ae" src="https://shaktischool.getcourse.ru/pl/lite/widget/script?id=1699231"></script></div></div></div>
   <div class="sl-sticky-mob" id="sl-sticky-mob" hidden><a class="sl-btn sl-btn-gold" href="#participation">Выбрать участие</a></div>
 </div>
 
 <script>
+(function(){
 const CONFIG = {
   preview: false, priceRub: 60000, priceApproved: false,
   startDate: "30 января 2027", startISO: "2027-01-30",
@@ -688,7 +707,7 @@ const CONFIG = {
 const FESTIVE = { snow: true, garland: true };
 const PHOTOS = {
   hero: { src: "", alt: "Шакти, ведущая программы", eager: true, width: 660, height: 880 },
-  shakti: { src: "shakti.jpg", alt: "Шакти, практикующий психолог", width: 600, height: 800 },
+  shakti: { src: "https://savinovy8-creator.github.io/formula/shakti.jpg", alt: "Шакти, практикующий психолог", width: 600, height: 800 },
   shakti2: { src: "", alt: "Шакти за работой", width: 600, height: 450 },
   continuation: { src: "", alt: "", width: 600, height: 450 },
   group: { src: "", approved: false, alt: "Участницы вводной программы", width: 640, height: 400 },
@@ -1031,14 +1050,18 @@ const TESTIMONIALS = [ /* { approved:true, text:"", author:"", program:"Форм
   window.addEventListener("resize", () => { if (!canvas.hidden) sizeSnow(); }, { passive: true });
   updateSnow();
 })();
-
+})();
 </script>
 <script>
 (function(){
   var modal=document.getElementById("sl-order-modal"),closeBtn=document.getElementById("sl-modal-close"),last=null;
+  var m1=document.getElementById("sl-widget-mount-1"),m2=document.getElementById("sl-widget-mount-2"),lab=document.getElementById("sl-modal-tariff");
   if(!modal)return;
   function open(e){
     if(e)e.preventDefault();
+    var two=this.getAttribute("data-sl-open-order")==="2";
+    m1.classList.toggle("sl-off",two); m2.classList.toggle("sl-off",!two);
+    lab.textContent=two?"Участие + 4 консультации · 91 000 ₽":"Участие в программе · 59 000 ₽";
     last=document.activeElement;
     modal.classList.add("sl-open"); modal.setAttribute("aria-hidden","false");
     document.documentElement.style.overflow="hidden"; closeBtn.focus();
@@ -1054,5 +1077,16 @@ const TESTIMONIALS = [ /* { approved:true, text:"", author:"", program:"Форм
   document.addEventListener("keydown",function(e){ if(e.key==="Escape"&&modal.classList.contains("sl-open"))close(); });
 })();
 </script>
-</body>
-</html>
+<script>
+(function(){
+  var root=document.getElementById("shakti-love");
+  if(!root)return;
+  function fit(){
+    root.style.marginLeft="0"; root.style.width="auto";
+    var left=root.getBoundingClientRect().left, w=document.documentElement.clientWidth;
+    if(Math.abs(left)>1||Math.abs(root.offsetWidth-w)>1){ root.style.width=w+"px"; root.style.marginLeft=(-left)+"px"; }
+  }
+  fit(); window.addEventListener("resize",fit,{passive:true}); window.addEventListener("load",fit);
+  if(window.ResizeObserver&&root.parentElement)new ResizeObserver(fit).observe(root.parentElement);
+})();
+</script>
